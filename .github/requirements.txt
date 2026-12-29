@@ -1,0 +1,14 @@
+[project]
+name = "onefd-downloader"
+version = "1.0.0"
+description = "ONEFD Auto Downloader for Android"
+requires-python = ">=3.9"
+
+[tool.flet]
+org = "dz.onefd"
+product = "ONEFD Downloader"
+company = "ONEFD"
+copyright = "Copyright (C) 2024"
+
+[tool.flet.app]
+module = "main"
